@@ -10,7 +10,8 @@ Thay vì chỉ dừng lại ở ý tưởng hay những dòng code nằm trên m
 
 ## Sản phẩm tiêu biểu
 
-- **Trường Học Nửa Đêm (Midnight School)** — Game kinh dị sinh tồn 3D góc nhìn thứ nhất thuần Việt lấy bối cảnh trường THPT Nhiệu Chỉ thập niên 90: ẩn nấp, nín thở trốn tủ, hé cửa nhìn trộm, chèn ghế vật lý, âm thanh định hướng 3D và bộ lọc VHS hoài cổ.
+- **Trường Học Nửa Đêm (Midnight School)** — [mtuanxbrays.itch.io/truong-hoc-nua-dem](https://mtuanxbrays.itch.io/truong-hoc-nua-dem)
+  Game kinh dị sinh tồn 3D góc nhìn thứ nhất thuần Việt lấy bối cảnh trường THPT Nhiệu Chỉ thập niên 90: ẩn nấp, nín thở trốn tủ, hé cửa nhìn trộm, chèn ghế vật lý, âm thanh định hướng 3D và bộ lọc VHS hoài cổ.
 - **Khủng Long Chạy Online** — [khung-long-chay.vercel.app](https://khung-long-chay.vercel.app/)
   Game HTML5 Canvas arcade nâng cấp từ trò khủng long mất mạng với 4 bản đồ tự chuyển cảnh, boss khủng long khổng lồ rượt đuổi, phương tiện (Ô tô, Xe tăng, UFO), vũ khí kiếm/súng và 9 skin.
 - **TSA Practice Studio** — [tsa-practice-studio.vercel.app](https://tsa-practice-studio.vercel.app/)
@@ -27,4 +28,5 @@ Thay vì chỉ dừng lại ở ý tưởng hay những dòng code nằm trên m
 - **Portfolio 3D:** [https://tran-tuan-brays.vercel.app/](https://tran-tuan-brays.vercel.app/)
 - **Trang Bio:** [https://bio-br34.vercel.app/](https://bio-br34.vercel.app/)
 - **Hệ sinh thái BR-34:** [https://shopbybrays.vercel.app/](https://shopbybrays.vercel.app/)
+- **Itch.io:** [https://mtuanxbrays.itch.io/](https://mtuanxbrays.itch.io/)
 - **GitHub:** [https://github.com/mt11022009mt-lab](https://github.com/mt11022009mt-lab)
