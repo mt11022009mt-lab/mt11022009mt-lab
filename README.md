@@ -1,8 +1,8 @@
 # Trần Minh Tuấn (Brays)
 
-> **2K9 Hải Phòng – Nghĩ ra là code, làm thật, ship thật.**
+> **Indie Game & Web Developer · Founder BR-34**
 
-**Trần Minh Tuấn (Brays)** là lập trình viên trẻ, nhà phát triển sản phẩm số và người sáng tạo công nghệ thế hệ **2K9**, sinh ra và lớn lên tại **Hải Phòng (Hải Dương cũ), Việt Nam**. Với thương hiệu cá nhân **Brays**, **BR-34** và **Tuấn Studio**, Tuấn tập trung tự học lập trình, phát triển game, xây dựng website và các nền tảng trực tuyến có tính ứng dụng thực tế.
+**Trần Minh Tuấn (Brays)** là lập trình viên độc lập (Indie Game & Web Developer), nhà phát triển sản phẩm số và người sáng tạo công nghệ tại Việt Nam. Với thương hiệu cá nhân **Brays**, **BR-34** và **Tuấn Studio**, Tuấn tập trung phát triển game, xây dựng website và các nền tảng trực tuyến có tính ứng dụng thực tế.
 
 Thay vì chỉ dừng lại ở ý tưởng hay những dòng code nằm trên máy, Brays chọn cách biến ý tưởng thành sản phẩm, triển khai lên Internet và đưa đến tay người dùng.
 
